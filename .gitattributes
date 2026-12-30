@@ -1,0 +1,5 @@
+* text=auto
+
+*.pt binary
+*.onnx binary
+*.om binary
